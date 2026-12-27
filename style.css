@@ -1,0 +1,34 @@
+:root{--bg:#f7f8f6;--ink:#17302e;--muted:#52655f;--line:#d5dcd7;--accent:#12504b;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#101a19;--ink:#e8efec;--muted:#a3b5af;--line:#2f403d;--accent:#7fd1c5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:1040px;margin:auto;padding:20px 24px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font:600 21px var(--serif);text-decoration:none}
+nav{display:flex;gap:20px}
+a{color:var(--accent)}
+h1,h2{font-family:var(--serif);line-height:1.15;text-wrap:balance}
+h1{max-width:15ch;margin:32px 0 16px;font-size:clamp(38px,6.5vw,64px)}
+h2{margin:0 0 10px;font-size:27px}
+p{margin:0 0 14px;max-width:66ch}
+.lead{font-size:20px;max-width:54ch}
+.get{display:inline-block;padding:12px 20px;border-radius:10px;background:var(--accent);color:var(--bg);font-weight:600;text-decoration:none}
+.get:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.shot{display:block;width:100%;height:auto;margin:28px 0 8px;border:1px solid var(--line);border-radius:12px}
+section{padding:36px 0}
+.hero{padding-top:0}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;padding-bottom:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{padding:11px 10px 11px 0;border-bottom:1px solid var(--line);text-align:left}
+.prices{display:flex;flex-wrap:wrap;gap:12px 40px;margin:24px 0;padding:0;list-style:none}
+.prices strong{display:block;font:600 32px/1.2 var(--serif)}
+.small,footer p{color:var(--muted);font-size:15px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 0}
+article{max-width:720px}
+article h1{font-size:40px}
+article h2{margin-top:32px;font-size:22px}
+footer{display:flex;flex-wrap:wrap;gap:8px 20px;border-top:1px solid var(--line);margin-top:40px}
+footer p{flex-basis:100%;margin:8px 0}

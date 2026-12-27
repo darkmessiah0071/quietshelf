@@ -1,0 +1,33 @@
+# QuietShelf
+
+> QuietShelf is a Chrome extension for saving articles to read later, highlighting web pages and reading them in a distraction-free side panel. The library is stored on the user's own computer. There is no account and no QuietShelf server.
+
+## Who it is for
+People who read a lot online and want to keep articles, quotes and notes privately: students, researchers, writers and professionals. It suits people looking for a local replacement for closed read-later services.
+
+## Included in Basic (no card, no time limit)
+- Save unlimited pages with clean article text, readable offline
+- Unlimited highlights in five colors, with notes
+- Reader with light, sepia and dark themes, adjustable text size, reading progress and read-aloud with installed voices
+- Key-point and TL;DR summaries, and translation, using Chrome's on-device AI where the computer supports it; summaries otherwise fall back to an outline without AI
+- Tags and search across titles, article text and highlights
+- Import from Pocket, Omnivore, Instapaper, Raindrop and browser bookmarks
+- Full backup and restore, and Markdown export
+
+## Premium adds
+Ask your shelf (answers from saved pages, with sources), spaced highlight review, multi-article digests, rewrite formats (executive brief, study notes, action items, plain English), folders, automatic tags, offline snapshots with images, and export to Obsidian, Notion-ready Markdown and CSV.
+
+## Premium prices (USD)
+- Monthly: $4.99 per month
+- Yearly: $34.99 per year
+- Lifetime: $59.99 one payment
+
+## Limits
+Desktop Chrome 116 or later. AI features need Chrome 138 or later and suitable hardware. The user clicks the extension on each site before it can read a page. There is no sync between devices.
+
+## Links
+- [Home](https://darkmessiah0071.github.io/quietshelf/)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/llilgadabjoockjnlanjmhnjgfnopicj)
+- [Support](https://darkmessiah0071.github.io/quietshelf/support.html)
+- [Privacy Policy](https://darkmessiah0071.github.io/quietshelf/privacy.html)
+- [Terms of Service](https://darkmessiah0071.github.io/quietshelf/terms.html)
